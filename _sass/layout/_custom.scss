@@ -1,0 +1,118 @@
+/* ==========================================================================
+   CUSTOM COLOURS AND SMALL TOUCHES
+   Change the three values below to recolour the whole site.
+   ========================================================================== */
+
+:root {
+  --accent-color      : #2774ae;  /* links and icons */
+  --accent-color-dark : #005587;  /* headings, dates and link hover */
+  --accent-warm       : #ffb81c;  /* short bar under headings */
+
+  --global-base-color                : var(--accent-color);
+  --global-link-color                : var(--accent-color);
+  --global-link-color-hover          : var(--accent-color-dark);
+  --global-link-color-visited        : var(--accent-color);
+  --global-masthead-link-color-hover : var(--accent-color);
+  --global-fig-caption-color         : #7a8288;
+}
+
+html[data-theme="dark"] {
+  --accent-color      : #8bb8e8;
+  --accent-color-dark : #c3d7ee;
+  --accent-warm       : #ffd100;
+
+  --global-base-color                : var(--accent-color);
+  --global-link-color                : var(--accent-color);
+  --global-link-color-hover          : var(--accent-color-dark);
+  --global-link-color-visited        : var(--accent-color);
+  --global-masthead-link-color-hover : var(--accent-color);
+}
+
+/* Headings: coloured, with a short warm bar instead of a full-width rule */
+.page__title,
+.page__content h1,
+.page__content h2 {
+  color: var(--accent-color-dark);
+  border-bottom: 0;
+  padding-bottom: 0;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 2em;
+    height: 3px;
+    margin-top: 0.4em;
+    border-radius: 2px;
+    background: var(--accent-warm);
+  }
+}
+
+.page__content h1,
+.page__content h2 {
+  margin-top: 1.6em;
+}
+
+/* Links: coloured, underlined only on hover */
+.page__content a {
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+/* Sidebar links */
+.author__urls a:hover {
+  color: var(--accent-color-dark);
+}
+
+/* News: no bullets, dates in the accent colour and aligned in a column */
+.page__content ul.news-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 0.5em;
+    padding-left: 5.4em;
+  }
+}
+
+.news-date {
+  float: left;
+  width: 5.4em;
+  margin-left: -5.4em;
+  color: var(--accent-color-dark);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Footer: hide the "Follow" row (the same links are in the sidebar) so the pinned footer stays slim */
+.page__footer-follow {
+  display: none;
+}
+
+/* On short windows, keep the sidebar's scroll area above the pinned footer so no link hides behind it */
+@media screen and (min-width: 1024px) {
+  .sidebar {
+    bottom: 5em;
+    scrollbar-width: thin;
+    scrollbar-color: var(--global-border-color) transparent;
+  }
+}
+
+/* Chinese name beside the sidebar name, in a Kai typeface.
+   name-zh.woff2 holds only the three characters of the name (see assets/fonts/name-zh-OFL.txt). */
+@font-face {
+  font-family: "Name Kai";
+  src: url("../fonts/name-zh.woff2") format("woff2");
+  font-display: swap;
+}
+
+.author__name-zh {
+  margin-left: 0.25em;
+  font-family: "Name Kai", "Kaiti SC", STKaiti, KaiTi, serif;
+  font-size: 0.95em;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
