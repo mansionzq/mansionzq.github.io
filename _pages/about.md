@@ -11,7 +11,7 @@ I am an M.S. student in Computer Science at UCLA, advised by [Prof. Nanyun Peng]
 
 I am interested in making LLM agents more efficient, with a focus on agent memory and context management.
 
-**I am applying to Ph.D. programs for Fall 2027.** I am always happy to chat about research or potential collaborations, so feel free to [reach out](mailto:mansionzq@cs.ucla.edu).
+**I am applying to Ph.D. programs for Fall 2027.** I am always happy to chat about research or potential collaborations, so feel free to reach out at [mansionzq@cs.ucla.edu](mailto:mansionzq@cs.ucla.edu).
 
 News
 ======
